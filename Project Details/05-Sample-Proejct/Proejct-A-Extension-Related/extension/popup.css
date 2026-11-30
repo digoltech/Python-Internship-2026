@@ -1,0 +1,158 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f7f8fa;
+  color: #17212b;
+}
+
+body {
+  width: 360px;
+  min-height: 360px;
+  margin: 0;
+}
+
+main {
+  padding: 16px;
+}
+
+header {
+  margin-bottom: 14px;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 4px;
+  font-size: 20px;
+}
+
+header p,
+#status,
+.bookmark-url,
+.bookmark-date {
+  color: #526170;
+  font-size: 12px;
+}
+
+#status {
+  min-height: 16px;
+  margin: 8px 0;
+}
+
+#status[data-error="true"] {
+  color: #a32121;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  border: 1px solid #bdc7d1;
+  border-radius: 6px;
+  padding: 7px 10px;
+  background: #fff;
+  color: #17212b;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #eef3f8;
+}
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+  outline: 3px solid #3978c5;
+  outline-offset: 2px;
+}
+
+.primary {
+  width: 100%;
+  border-color: #14599e;
+  background: #14599e;
+  color: #fff;
+  font-weight: 600;
+}
+
+.primary:hover {
+  background: #0e477f;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.search-row,
+.list-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-row input {
+  min-width: 0;
+  flex: 1;
+  border: 1px solid #bdc7d1;
+  border-radius: 6px;
+  padding: 7px;
+}
+
+.list-heading {
+  justify-content: space-between;
+  margin-top: 18px;
+}
+
+h2 {
+  margin-bottom: 0;
+  font-size: 15px;
+}
+
+#bookmark-list {
+  display: grid;
+  gap: 8px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bookmark {
+  overflow-wrap: anywhere;
+  border: 1px solid #d5dce3;
+  border-radius: 6px;
+  padding: 9px;
+  background: #fff;
+}
+
+.bookmark-title {
+  display: block;
+  margin-bottom: 4px;
+  color: #14599e;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.bookmark-url,
+.bookmark-date {
+  margin: 0 0 4px;
+}
+
+.bookmark-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.empty-state {
+  color: #526170;
+  font-size: 13px;
+}

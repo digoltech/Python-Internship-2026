@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "PagePocket Local Reading List",
+  "version": "1.0.0",
+  "description": "Save and search pages using a local Python service.",
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:5050/*"
+  ],
+  "action": {
+    "default_title": "PagePocket",
+    "default_popup": "popup.html"
+  }
+}
