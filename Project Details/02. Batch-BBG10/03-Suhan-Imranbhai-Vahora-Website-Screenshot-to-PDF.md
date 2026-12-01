@@ -3,7 +3,7 @@
 ## Student and project
 
 - **Student:** Suhan Imranbhai Vahora
-- **Enrollment id:** Not provided
+- **Enrollment id:** 2410040978
 - **Project type:** Chrome extension with optional local Python service
 
 ## Purpose and expected result
